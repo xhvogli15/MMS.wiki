@@ -1,4 +1,4 @@
-_**My progress:**_
+# **My progress:**
 ***
 
 **WEEK 1**
