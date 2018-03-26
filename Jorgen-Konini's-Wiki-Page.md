@@ -1,9 +1,10 @@
 # _My progress:_
 
 ***
-## Week 1
-* Decided on the topic after sharing ideas with the group
-* Was given the role of Researcher
+## Week 3
+* Continued my research on some other frameworks.
+* Started making different designs on [mock ups](https://mockup.io/about/) for the application in  .
+
 
 ***
 ## Week 2
@@ -12,8 +13,8 @@
 * Created github account. 
 
 ***
-## Week 3
-* Continued my research on some other frameworks.
-* Started making different designs on [mock ups](https://mockup.io/about/) for the application in  .
+## Week 1
+* Decided on the topic after sharing ideas with the group
+* Was given the role of Researcher
 
 ***
