@@ -3,9 +3,9 @@ Welcome to the MMS wiki!
 _Progress on the project:_
 
 ***
-WEEK 4
+**WEEK 4**
 ***
-WEEK 3
+**WEEK 3**
 
 Greisa:
 * Wrote Meeting Report of the week
@@ -24,7 +24,7 @@ Xheni:
 * Got the contents of the anamnesis (medical history) from the family doctor
 * Got the "Etika mjekësore" book and some other pages related to legal issues
 ***
-WEEK 2
+**WEEK 2**
 
 Greisa & Xheni: Created a questionnaire on what to ask the doctors we are going to communicate with
 
@@ -49,7 +49,7 @@ and what can be done digitally in order to make the patients' life easier.
 All in the team:
 * Created their own GitHub account and collaborated to the project
 ***
-WEEK 1:
+**WEEK 1**
 
 Jola: Suggested the idea of Online Waiter as a project topic
 
