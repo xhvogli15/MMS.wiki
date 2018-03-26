@@ -1,3 +1,57 @@
 Welcome to the MMS wiki!
 
 _Progress on the project:_
+
+***
+WEEK 4
+***
+WEEK 3
+Greisa:
+* Wrote Meeting Report of the week
+* Met in person and got more information from the doctor I talked to the previous week
+* Managed to get a copy of a Medical Record Sheet
+Jola:
+* Came into agreement with doctor Marjo Ndoja to be in contact during the whole project.
+* Got the contents of doctors' registers and the medicament prescription format.
+Jorgen:
+* Continued his research on some other frameworks.
+* Started making different designs on mock ups for the application.
+Xheni:
+* Got the contents of the anamnesis (medical history) from the family doctor
+* Got the "Etika mjekësore" book and some other pages related to legal issues
+***
+WEEK 2
+Greisa & Xheni: Created a questionnaire on what to ask the doctors we are going to communicate with
+Greisa:
+* Wrote Meeting Report of the week
+* Talked to a doctor on the phone and got information based on the questionnaire
+Jola:
+* Started communicating with two different doctors to get information about their working environment policies.
+* Was mainly focused on the doctors opinions on how the current management system could be improved.
+* Used the questionnaire that Greisa and Xheni created to get a full documented information from the doctors requests.
+Jorgen:
+* Started the research on different web application development frameworks like:Framework 7, Ruby on Rails and ASP.net
+* Started learning about each framework advantages and disadvantages according to our project.
+Xheni:
+* Talked to a medical student (friend of hers) and got information about how things work in public hospitals 
+and what can be done digitally in order to make the patients' life easier.
+* Talked to the family doctor and got information based on the questionnaire
+All in the team:
+* Created their own GitHub account and collaborated to the project
+***
+WEEK 1:
+Jola: Suggested the idea of Online Waiter as a project topic
+Xheni: Suggested a web-based application related to hospitals
+All in the team:
+* Had our first project meeting together
+* Exchanged contact information
+* Decided on the project topic(title) : Medical Management System
+* Decided on the team name: MM System
+* Roles were assigned:
+   * Team Captain: Xheni Vogli    
+   * Editor: Greisa Ajdini
+   * Client Representative: Greisa Ajdini, Jola Koçi, Orald Veizi
+   * Tester: All in the team     
+   * Researcher: Jorgen Konini, Xheni Vogli   
+   * Repo Master: Xheni Vogli   
+   * Optimist, Pessimist, Analyst: All in the team
