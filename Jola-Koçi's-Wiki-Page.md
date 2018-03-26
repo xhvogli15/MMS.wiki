@@ -1,9 +1,9 @@
 # _My progress:_
-## _Week 1_
+## _Week 3_
 
-* Suggested the idea of  Online Waiter as a project topic.
-* Decided on the current topic together with the group.
-* Was given the role of client representative.
+* Came into agreement with doctor Marjo Ndoja to be in contact during the whole project.
+* Got the contents of doctors registers and the medicament prescription format.
+
 
 ***
 
@@ -14,10 +14,11 @@
 * Used the questionnaire that Greisa and Xheni created to get a full documented information from the doctors requests.
 
 ***
-## _Week 3_
 
-* Came into agreement with doctor Marjo Ndoja to be in contact during the whole project.
-* Got the contents of doctors registers and the medicament prescription format.
+## _Week 1_
 
+* Suggested the idea of  Online Waiter as a project topic.
+* Decided on the current topic together with the group.
+* Was given the role of client representative.
  
  
