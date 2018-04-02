@@ -12,6 +12,14 @@ _Progress on the project:_
 * Wrote a new and updated description of the project at readme
 * Wrote part 1,2.5 and 2.6 in the first draft of Requirements Specification
 
+**Jola:**
+* Wrote the Meeting Report of the week
+* Completed half of section 3.2(Non-functional requirements) in the first draft of Requirement Specification
+
+**Jorgen:**
+* Completed the sections of Product Context(2.1), User Characteristics(2.2) and Assumptions(2.3) in the first draft of Requirements Specifications.
+* Got information of the contents of medical reports.
+
 **Xheni:** 
 * Talked to the family doctor about the ethical issues concerning the people who have access to the medical history of a patient.
 * Completed the 3.1 and 3.3 section of the Requirements Specification document as the first draft.
