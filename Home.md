@@ -4,7 +4,9 @@ _Progress on the project:_
 
 ***
 **WEEK 4**
+
 **All in the team:** decided that the application will be implemented in object-oriented PHP, without using any framework.
+
 **Xheni:** 
 * Talked to the family doctor about the ethical issues concerning the people who have access to the medical history of a patient.
 * Completed the 3.1 and 3.3 of the Requirements Specification document as the first draft.
