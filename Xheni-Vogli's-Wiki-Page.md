@@ -1,5 +1,10 @@
 # **My progress:**
 ***
+**WEEK 4**
+1. Talked to the family doctor about the ethical issues concerning the people who have access to the medical history of a patient.
+2. Completed the 3.1 and 3.3 section of the Requirements Specification document as the first draft.
+***
+
 
 **WEEK 3**
 1. Got the contents of the anamnesis (medical history) from the family doctor
