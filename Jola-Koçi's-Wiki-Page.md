@@ -1,4 +1,11 @@
 # _My progress:_
+## _Week 4_
+
+* Wrote the Meeting Report of the week
+* Completed half of section 3.2(Non-functional requirements) in the first draft of Requirement Specification
+
+
+***
 ## _Week 3_
 
 * Came into agreement with doctor Marjo Ndoja to be in contact during the whole project.
