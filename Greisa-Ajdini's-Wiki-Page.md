@@ -1,4 +1,10 @@
 # _My progress:_
+WEEK 4:
+* Found a new information contact that works in the Regional Hospital of Fier and managed to get information on the administrative part of the hospital, the way the emergency works and the format of the registers
+* Wrote a new and updated description of the project at readme
+* Wrote part 1,2.5 and 2.6 in the first draft of Requirements Specification
+
+***
 
 WEEK 3:
 * Wrote Meeting Report of the week
