@@ -1,4 +1,8 @@
 # _My progress:_
+***
+## Week 4
+* Completed the sections of Product Context(2.1), User Characteristics(2.2) and Assumptions(2.3) in the first draft of Requirements Specifications.
+* Got information of the contents of  medical reports.
 
 ***
 ## Week 3
