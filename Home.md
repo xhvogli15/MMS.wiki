@@ -6,10 +6,12 @@ _Progress on the project:_
 **WEEK 4**
 
 **All in the team:** decided that the application will be implemented in object-oriented PHP, without using any framework.
+
 **Greisa:**
 * Found a new information contact that works in the Regional Hospital of Fier and managed to get information on the administrative part of the hospital, the way the emergency works and the format of the registers
 * Wrote a new and updated description of the project at readme
 * Wrote part 1,2.5 and 2.6 in the first draft of Requirements Specification
+
 **Xheni:** 
 * Talked to the family doctor about the ethical issues concerning the people who have access to the medical history of a patient.
 * Completed the 3.1 and 3.3 section of the Requirements Specification document as the first draft.
