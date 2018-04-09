@@ -1,4 +1,11 @@
 # **My progress:**
+
+***
+**WEEK 5**
+1. Sketched the page view for the admin as a user
+***
+
+
 ***
 **WEEK 4**
 1. Talked to the family doctor about the ethical issues concerning the people who have access to the medical history of a patient.
