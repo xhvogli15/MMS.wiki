@@ -2,7 +2,6 @@
 WEEK 5:
 * Did the sketches for the specialist doctor user 
 * Did the 1st draft of user scenarios for the specialist doctor user
-* Looked at some web pages designs to discuss with the group during our next meeting
 
 ***
 
