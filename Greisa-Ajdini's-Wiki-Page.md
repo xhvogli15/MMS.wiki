@@ -1,4 +1,11 @@
 # _My progress:_
+WEEK 5:
+* Did the sketches for the specialist doctor user 
+* Did the 1st draft of user scenarios for the specialist doctor user
+* Looked at some web pages designs to discuss with the group during our next meeting
+
+***
+
 WEEK 4:
 * Found a new information contact that works in the Regional Hospital of Fier and managed to get information on the administrative part of the hospital, the way the emergency works and the format of the registers
 * Wrote a new and updated description of the project at readme
