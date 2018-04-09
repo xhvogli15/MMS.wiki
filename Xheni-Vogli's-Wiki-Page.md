@@ -1,12 +1,17 @@
 # **My progress:**
+***
 
 ***
 **WEEK 5**
 1. Sketched the page view for the admin as a user
+2. Made a research online for the import/export of the data for patients from the family and specialist doctor as well, based on what the implementation of the code would be in order for the specialist doctors not to interfere with the ethics of patients (not to get data directly from the database). Below are some links to get a better idea:
+
+* [MySQL Data to XML Using PHP](https://www.youtube.com/watch?v=03aw2UyyYGU)
+* [Read XML Data - Using PHP](https://www.youtube.com/watch?v=I0LO5RA41_Q)
+* [Sending Dynamic data from form to XML file with the help of PHP](https://www.youtube.com/watch?v=nUNL1KW7Ejo)
+* [PHP: XML Add and Delete](https://www.youtube.com/watch?v=CBmB2fc0IUM)
 ***
 
-
-***
 **WEEK 4**
 1. Talked to the family doctor about the ethical issues concerning the people who have access to the medical history of a patient.
 2. Completed the 3.1 and 3.3 section of the Requirements Specification document as the first draft.
