@@ -1,6 +1,28 @@
 Welcome to the MMS wiki!
 
 _Progress on the project:_
+***
+**WEEK 5**
+**All in the team:**
+
+* Discussed about the sketches
+* Talked with the team of PMS about the issue of import/export of the patients' data
+
+**Greisa:**
+
+* Did the sketches for the specialist doctor user
+* Did the 1st draft of user scenarios for the specialist doctor user
+
+**Xheni:**
+
+* Sketched the page view for the admin as a user
+* Made a research online for the import/export of the data for patients from the family and specialist doctor as well, based on what the implementation of the code would be in order for the specialist doctors not to interfere with the ethics of patients (not to get data directly from the database). Below are some links to get a better idea:
+
+* [MySQL Data to XML Using PHP](https://www.youtube.com/watch?v=03aw2UyyYGU)
+* [Read XML Data - Using PHP](https://www.youtube.com/watch?v=I0LO5RA41_Q)
+* [Sending Dynamic data from form to XML file with the help of PHP](https://www.youtube.com/watch?v=nUNL1KW7Ejo)
+* [PHP: XML Add and Delete](https://www.youtube.com/watch?v=CBmB2fc0IUM)
+***
 
 ***
 **WEEK 4**
