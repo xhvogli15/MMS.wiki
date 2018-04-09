@@ -25,7 +25,6 @@ _Progress on the project:_
 * [PHP: XML Add and Delete](https://www.youtube.com/watch?v=CBmB2fc0IUM)
 ***
 
-***
 **WEEK 4**
 
 **All in the team:** decided that the application will be implemented in object-oriented PHP, without using any framework.
