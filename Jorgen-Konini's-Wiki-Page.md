@@ -1,5 +1,11 @@
 # _My progress:_
 ***
+## Week 5
+* Sketched the homepage and login page of our project.
+* Made a research on the contents of  medical registers.
+* Completed the Meeting report of week 5
+
+***
 ## Week 4
 * Completed the sections of Product Context(2.1), User Characteristics(2.2) and Assumptions(2.3) in the first draft of Requirements Specifications.
 * Got information of the contents of  medical reports.
