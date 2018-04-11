@@ -1,4 +1,10 @@
 # _My progress:_
+## _Week 5_
+
+* Designed the sketches for the receptionist user including the main page, emergency page and the personal profile of the receptionist.
+
+
+***
 ## _Week 4_
 
 * Wrote the Meeting Report of the week
