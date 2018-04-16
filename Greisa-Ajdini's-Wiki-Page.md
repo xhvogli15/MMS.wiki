@@ -1,4 +1,12 @@
 # _My progress:_
+WEEK 6:
+* Updated description of the project at readme
+* Updated my part on the Requirements Specification document, based on changes we made to our project
+* Did user scenarios for specialist doctor user
+* Did use cases for specialist doctor user
+
+***
+
 WEEK 5:
 * Did the sketches for the specialist doctor user 
 * Did the 1st draft of user scenarios for the specialist doctor user
