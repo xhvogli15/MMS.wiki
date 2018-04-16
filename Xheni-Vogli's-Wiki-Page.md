@@ -1,7 +1,15 @@
 # **My progress:**
 ***
 
+**WEEK 6**
+
+1. Updated the Functional Requirements
+2. Completed User Stories for Admin as a user
+3. Completed User Scenarios for Admin as a user
+4. Completed Use Cases for Admin as a user
+
 ***
+
 **WEEK 5**
 1. Sketched the page view for the admin as a user
 2. Made a research online for the import/export of the data for patients from the family and specialist doctor as well, based on what the implementation of the code would be in order for the specialist doctors not to interfere with the ethics of patients (not to get data directly from the database). Below are some links to get a better idea:
