@@ -1,4 +1,12 @@
 # _My progress:_
+## _Week 6_
+
+* Remade all the sketches by using [moqups.com](https://app.moqups.com/unsaved/0497fc73/edit/page/ad64222d5) for all users interfaces making them more user friendly.
+* Updated the 'Non-functional requirements' chapters 3.2.1,3.2.2,3.2.3 and 3.2.4 in the second draft of Requirerments Specifications.
+* Created the user scenarios and user stories for receptionist user.
+* Created the use cases for hospitals' receptionist.
+
+***
 ## _Week 5_
 
 * Designed the sketches for the receptionist user including the main page, emergency page and the personal profile of the receptionist.
