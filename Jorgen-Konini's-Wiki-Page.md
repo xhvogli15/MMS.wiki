@@ -1,4 +1,12 @@
 # _My progress:_
+
+## Week 6
+***
+* Updated the chapters 2.1, 2.2, 2.3 in the second draft of Requirements Specifications.
+* Designed the sketch for the new user added, nurse.
+* Wrote the user scenarios, use cases and user stories for the nurse user.
+
+***
 ***
 ## Week 5
 * Sketched the homepage and login page of our project.
