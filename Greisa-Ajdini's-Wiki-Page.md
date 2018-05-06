@@ -1,5 +1,6 @@
 # _My progress:_
 WEEK 8:
+
 Midterms week
 
 ***
