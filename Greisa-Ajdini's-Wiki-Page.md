@@ -1,6 +1,12 @@
 # _My progress:_
+WEEK 8:
+Midterms week
+
+***
+
 WEEK 7:
 * Did some use case diagrams
+
 ***
 
 WEEK 6:
