@@ -1,5 +1,18 @@
 # **My progress:**
 ***
+**WEEK 8 (Midterms Week)**
+
+1. Made changes to the Functional Requirements Document according to the discussion and collaboration with PMS group.
+
+***
+
+**WEEK 7**
+
+1. Did my part for Use Case Diagrams
+2. Updated description of the project at readme
+3. Updated the Functional Requirements
+
+***
 
 **WEEK 6**
 
