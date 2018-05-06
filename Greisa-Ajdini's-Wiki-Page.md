@@ -1,4 +1,8 @@
 # _My progress:_
+WEEK 7:
+* Did some use case diagrams
+***
+
 WEEK 6:
 * Updated description of the project at readme
 * Updated my part on the Requirements Specification document, based on changes we made to our project
