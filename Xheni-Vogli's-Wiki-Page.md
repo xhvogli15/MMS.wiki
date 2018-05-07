@@ -1,8 +1,13 @@
 # **My progress:**
 ***
-**WEEK 8 (Midterms Week)**
-
+**WEEK 9**
 1. Made changes to the Functional Requirements Document according to the discussion and collaboration with PMS group.
+2. Read online and managed to get some idea about coding and dealing with the import/export XML files using PHP.
+
+
+***
+
+**WEEK 8 (Midterms Week)**
 
 ***
 
