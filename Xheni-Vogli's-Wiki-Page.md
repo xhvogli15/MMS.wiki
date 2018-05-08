@@ -15,7 +15,7 @@
 
 1. Did my part for Use Case Diagrams
 2. Updated description of the project at readme
-3. Updated the Functional Requirements
+3. Updated the Functional Requirements according to the feedback of the professor
 
 ***
 
