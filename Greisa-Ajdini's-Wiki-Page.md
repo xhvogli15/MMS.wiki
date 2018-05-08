@@ -1,4 +1,10 @@
 # _My progress:_
+WEEK 9:
+* Worked on the Use Case Diagrams again
+* Worked on Activity Diagrams
+
+***
+
 WEEK 8:
 
 Midterms week
@@ -6,7 +12,7 @@ Midterms week
 ***
 
 WEEK 7:
-* Did some use case diagrams
+* Did some Use Case Diagrams
 
 ***
 
