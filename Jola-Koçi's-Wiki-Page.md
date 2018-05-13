@@ -1,4 +1,13 @@
 # _My progress:_
+## _Week 8_
+
+* Midterms week
+***
+
+## _Week 7_
+
+* Made some research on different types of diagrams.
+***
 ## _Week 6_
 
 * Remade all the sketches by using [moqups.com](https://app.moqups.com/unsaved/0497fc73/edit/page/ad64222d5) for all users interfaces making them more user friendly.
