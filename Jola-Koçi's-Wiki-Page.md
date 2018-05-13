@@ -1,4 +1,13 @@
 # _My progress:_
+## _Week 10_
+
+* Made the sequential diagrams about different cases: Emergency, Appointment, Hospitalization ,Adding and import/export.
+* Started a research about how we can include JavaScript in our project code.
+***
+## _Week 9_
+
+* Continued on research about sequential diagrams.
+***
 ## _Week 8_
 
 * Midterms week
