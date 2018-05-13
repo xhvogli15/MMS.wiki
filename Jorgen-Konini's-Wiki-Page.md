@@ -1,5 +1,26 @@
 # _My progress:_
+## Week 10
+***
+* Created the Collaboration Diagrams based on different situations on our Medical Management System such as: Hospitalization, Emergency and adding employees.
+* Took records on meeting report of the week.
+* Made some research on how I could improve the design of our project using CSS.
 
+***
+## Week 9
+***
+* Continued on some research on different types of diagrams such as : Sequence and Collaboration Diagrams.
+
+***
+## Week 8
+***
+* Midterms week.
+
+***
+## Week 7
+***
+* Made some research on different types of diagrams such as : Sequence and Collaboration Diagrams.
+
+***
 ## Week 6
 ***
 * Updated the chapters 2.1, 2.2, 2.3 in the second draft of Requirements Specifications.
