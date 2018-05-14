@@ -1,7 +1,14 @@
 # _My progress:_
+WEEK 10:
+* Finished Activity Diagrams
+* Re-did Use Case Diagrams based on the Professor's feedback
+* Did ERD with Xheni
+* Started coding the Web Application
+
+***
+
 WEEK 9:
-* Worked on the Use Case Diagrams again
-* Worked on Activity Diagrams
+* Started working on Activity Diagrams
 
 ***
 
