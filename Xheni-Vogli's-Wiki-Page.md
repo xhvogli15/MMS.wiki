@@ -1,5 +1,16 @@
 # **My progress:**
 ***
+**WEEK 10**
+
+1. Completed State Diagrams
+2. Revised Use Case Diagrams
+3. Finished ER Diagram and DB Schema in collaboration with Greisa
+4. Worked on relating the database records using PHP and XML for the Import/Export of the patient's records
+5. Updated the Requirements Specification document (third draft)
+
+
+***
+
 **WEEK 9**
 1. Made changes to the Functional Requirements Document according to the discussion and collaboration with PMS group.
 2. Read online and managed to get some idea about coding and dealing with the import/export XML files using PHP.
