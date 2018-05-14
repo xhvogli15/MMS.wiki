@@ -1,8 +1,19 @@
 # _My progress:_
 
+
+***
+## Week 9
+* Worked on Data Flow Diagram
+* Working with Class Diagram
+***
+## Week 8
+* Midterm week
+***
+## Week 7
+* Wrote use cases for 'Family Doctor'
 ***
 ## Week 6
-* Wrote the user scenarios, use cases for 'Family Doctor'
+* Wrote the user scenarios
 * Wrote Meeting Report
 ***
 ## Week 5
