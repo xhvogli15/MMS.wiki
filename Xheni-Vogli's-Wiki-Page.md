@@ -1,5 +1,15 @@
 # **My progress:**
 ***
+
+**WEEK 11**
+
+1. Revised State Diagrams
+2. Continued with the code for XML Import/Export of the patient's records
+
+
+***
+
+
 **WEEK 10**
 
 1. Completed State Diagrams
