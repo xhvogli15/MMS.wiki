@@ -1,4 +1,10 @@
 # _My progress:_
+WEEK 11:
+* Changed some of the Activity Diagrams based on the Professor's feedback
+* Continued coding the Web Application
+
+***
+
 WEEK 10:
 * Finished Activity Diagrams
 * Re-did Use Case Diagrams based on the Professor's feedback
