@@ -1,4 +1,11 @@
 # _My progress:_
+## Week 11
+***
+* Created the Deployment Diagram based on the front end and back end  devices needed.
+* Made some research on how I could improve the design of our project using CSS.
+* Started editing the project by using CSS.
+
+***
 ## Week 10
 ***
 * Created the Collaboration Diagrams based on different situations on our Medical Management System such as: Hospitalization, Emergency and adding employees.
