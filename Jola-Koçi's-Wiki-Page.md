@@ -1,4 +1,10 @@
 # _My progress:_
+## _Week 11_
+
+* Made the component diagrams about different cases: Emergency, Appointment, Hospitalization ,Adding and import/export.
+* Started a research about how we can include JavaScript in our project code.
+* Completed the Weekly Report
+***
 ## _Week 10_
 
 * Made the sequential diagrams about different cases: Emergency, Appointment, Hospitalization ,Adding and import/export.
