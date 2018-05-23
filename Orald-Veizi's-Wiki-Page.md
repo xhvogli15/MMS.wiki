@@ -1,6 +1,11 @@
 # _My progress:_
-
-
+## Week 11
+* Making some research on security issues and serializing
+* Working on 2nd and 3d level of DFD
+***
+## Week 10
+* Finished 2 Class Diagrams
+* Started working on Object Diagrams
 ***
 ## Week 9
 * Worked on Data Flow Diagram
