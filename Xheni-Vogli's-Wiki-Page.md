@@ -2,7 +2,7 @@
 ***
 **WEEK 12**
 
-1. Finished the code for XML Import/Export of the patient's records and also the update of the XML file from the specialist doctor in order to be sent back to the polyclinic and the update of the databse at the hospital part as well.
+1. Finished the code for XML Import/Export of the patient's records and also the update of the XML file from the specialist doctor in order to be sent back to the polyclinic and the update of the database at the hospital part as well.
 2. Updated the ERD and DB Schema according to the final database relations.
 
 
