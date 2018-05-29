@@ -1,4 +1,10 @@
 # _My progress:_
+WEEK 12:
+* Finished with the coding part
+* Updated some parts of the Requirements Specification document 
+
+***
+
 WEEK 11:
 * Changed some of the Activity Diagrams based on the Professor's feedback
 * Continued coding the Web Application
