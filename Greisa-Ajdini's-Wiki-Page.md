@@ -2,6 +2,8 @@
 WEEK 13:
 * Did project planning with Xheni
 * Did gantt charts and networks
+* Updated my parts in Requirements Specifications(1, 2.5, 2.6, User Scenarios and Use Cases for Specialist Doctor, 
+ Use Case Diagrams, Activity Diagrams)
 * Did CSS of the Web Application with Jorgen
 
 ***
