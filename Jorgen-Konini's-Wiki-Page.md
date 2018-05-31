@@ -1,4 +1,17 @@
 # _My progress:_
+## _Week 13_
+
+* Updated the Scenarios for Nurse in the final document of Requirement Specifications.
+* Updated the Deployment Diagram according to the External Libraries and DataBase Connections included to the code.
+* Updated the Collaboration Diagram.
+
+***
+## Week 12
+***
+* Finished CSS.
+* Updated the Use Cases for Nurse user at the final documentation.
+
+***
 ## Week 11
 ***
 * Created the Deployment Diagram based on the front end and back end  devices needed.
