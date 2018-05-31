@@ -4,6 +4,10 @@
 
 1. Finished the code for XML Import/Export of the patient's records and also the update of the XML file from the specialist doctor in order to be sent back to the polyclinic and the update of the database at the hospital part as well.
 2. Updated the ERD and DB Schema according to the final database relations.
+3. Wrote Implementation technology chapter.
+4. Wrote numbers to all related diagrams.
+5. Updated and finished the whole Requirements Specification document.
+6. Put all files in the CD.
 
 
 ***
