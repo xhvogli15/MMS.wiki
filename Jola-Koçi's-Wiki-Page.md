@@ -1,4 +1,17 @@
 # _My progress:_
+## _Week 13_
+
+* Updated the Scenarios for Receptionist in the final document of Requirement Specifications.
+* Updated the mockups with the changes coming from the code.
+* Updated the Component Diagram according to the namespaces used in the programming part.
+
+***
+## _Week 12_
+
+* Helped on CSS coding part of the project.
+* Updated the Use Cases for Receptionist in the final document of Requirement Specifications.
+
+***
 ## _Week 11_
 
 * Made the component diagrams about different cases: Emergency, Appointment, Hospitalization ,Adding and import/export.
