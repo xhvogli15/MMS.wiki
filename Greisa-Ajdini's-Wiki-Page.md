@@ -1,4 +1,11 @@
 # _My progress:_
+WEEK 13:
+* Did project planning with Xheni
+* Did gantt charts and networks
+* Did CSS of the Web Application with Jorgen
+
+***
+
 WEEK 12:
 * Finished with the coding part
 * Updated some parts of the Requirements Specification document 
