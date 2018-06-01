@@ -1,4 +1,10 @@
 # _My progress:_
+## Week 12
+* Draw Network Diagram
+* Made some test performance on the system
+* Made some minor changes in the code
+***
+
 ## Week 11
 * Making some research on security issues and serializing
 * Working on 2nd and 3d level of DFD
